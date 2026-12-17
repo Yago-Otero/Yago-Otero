@@ -47,7 +47,15 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=pluginsGLPI&repo=fields&theme=tokyonight&hide_border=true" alt="pluginsGLPI/fields repository card" />
 </a>
 
-<!-- STATS -->
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yago-Otero&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats for Yago-Otero" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yago-Otero&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages used by Yago-Otero" />
+  <img src="https://streak-stats.demolab.com?user=Yago-Otero&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for Yago-Otero" />
+</p>
+
+<!-- If the public github-readme-stats instance returns 503 or rate-limit errors, deploy your own instance on Vercel (see the anuraghazra/github-readme-stats repository). -->
 
 <!-- SNAKE -->
 
