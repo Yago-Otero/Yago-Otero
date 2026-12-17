@@ -57,7 +57,12 @@
 
 <!-- If the public github-readme-stats instance returns 503 or rate-limit errors, deploy your own instance on Vercel (see the anuraghazra/github-readme-stats repository). -->
 
-<!-- SNAKE -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yago-Otero/Yago-Otero/output/github-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Yago-Otero/Yago-Otero/output/github-snake.svg" />
+  </picture>
+</div>
 
 <!-- METRICS -->
 
