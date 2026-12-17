@@ -27,6 +27,7 @@ Carpeta local de trabajo: `/home/yago.otero/Documentos/WebProjects/Yago-Otero` (
 - 2026-12-17 · Recomendaciones oficiales de Claude Code (code.claude.com/docs): **no consultadas** para este plan, porque el `CLAUDE.md` global prohíbe subagentes y el plan es pequeño. No se presentan como verificadas.
 - 2026-12-17 · Estado de partida (comprobado con `gh`): login `Yago-Otero`, sin nombre ni bio, 2 repos públicos (`fields`, PHP; `android-inventory-agent`, Java), y el repo `Yago-Otero/Yago-Otero` no existe.
 - 2026-12-17 · P1: LinkedIn https://www.linkedin.com/in/yagooteromartinez/ ; web de TICGAL https://tic.gal ; stack = todas las insignias del plan **menos JavaScript** ; proyectos destacados: gappessentials (público), Gapp y Gapp Xtended (privados, sin enlace) y android-inventory-agent ; sección «Open source contributions» con pluginsGLPI/fields#1382 (único PR externo público fusionado). Los repos privados de TICGAL-Dev no se nombran. `docs/` no se ha commiteado (se decide en P5).
+- 2026-12-17 · P5: publicar ahora = sí; `docs/` se sube al repo público (commit `bdb8303 docs: add GitHub profile plan`).
 - 2026-12-17 · P2: el gráfico de actividad (github-readme-activity-graph.vercel.app) devuelve 402 DEPLOYMENT_DISABLED; se quita y P2 queda con 3 tarjetas (stats, top-langs, streak). Commit con mensaje `docs: add GitHub stats and streak cards`.
 
 ## Estado
@@ -35,7 +36,7 @@ Carpeta local de trabajo: `/home/yago.otero/Documentos/WebProjects/Yago-Otero` (
 - [x] P2 · Tarjetas de estadísticas y gráfico de actividad · modelo: haiku · deps: P1 · commit d99f01a
 - [x] P3 · Workflow de la serpiente · modelo: haiku · deps: P1 · commit 2881d15
 - [x] P4 · Workflow de lowlighter/metrics · modelo: sonnet · deps: P1 · commit ad2e8c2
-- [ ] P5 · Publicación y ajustes manuales (lo hace el usuario) · modelo: haiku · deps: P2, P3, P4
+- [~] P5 · Publicación y ajustes manuales (lo hace el usuario) · modelo: haiku · deps: P2, P3, P4
 - [ ] P6 · Traducciones · modelo: haiku · deps: P5
 
 ## Al terminar cada punto
