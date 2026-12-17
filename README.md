@@ -42,6 +42,7 @@
 ## Open source contributions
 
 - [pluginsGLPI/fields#1382](https://github.com/pluginsGLPI/fields/pull/1382) · Fix dropdown default values and inactive fields on item creation (merged).
+- [glpi-project/android-inventory-agent#435](https://github.com/glpi-project/android-inventory-agent/pull/435) and [#436](https://github.com/glpi-project/android-inventory-agent/pull/436) · OAuth token URL derived from the configured server instead of a hardcoded instance (closed without merge).
 
 <a href="https://github.com/pluginsGLPI/fields">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=pluginsGLPI&repo=fields&theme=tokyonight&hide_border=true" alt="pluginsGLPI/fields repository card" />
